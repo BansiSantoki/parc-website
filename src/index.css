@@ -6,13 +6,13 @@
   html {
     scroll-behavior: smooth;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
-    overflow-x: clip;
+    overflow-x: hidden;
   }
 
   body {
     background-color: #F5FAFF;
     color: #123C78;
-    overflow-x: clip;
+    overflow-x: hidden;
   }
 
   h1, h2, h3, h4, .font-display {

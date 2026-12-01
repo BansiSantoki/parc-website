@@ -32,7 +32,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Creative Staggered Service Showcase */}
-        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-4 pb-4 sm:-mx-6 sm:px-6 md:mx-0 md:flex-col md:gap-0 md:overflow-visible md:px-0 md:pb-0 md:space-y-8">
+        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain scroll-smooth px-4 pb-4 sm:-mx-6 sm:px-6 md:mx-0 md:flex-col md:gap-0 md:overflow-visible md:px-0 md:pb-0 md:space-y-8">
           {CORE_SERVICES.map((service, idx) => {
             const Icon = SERVICE_ICONS[idx];
             const isEven = idx % 2 === 0;
