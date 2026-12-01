@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import {
   Ear,
   MessageCircle,
@@ -38,12 +37,8 @@ export default function ServicesSection() {
             const isEven = idx % 2 === 0;
 
             return (
-              <motion.article
+              <article
                 key={service.slug}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-60px' }}
-                transition={{ duration: 0.45 }}
                 className="group w-[78vw] max-w-sm shrink-0 snap-center rounded-[2.5rem] border border-[#087CC1]/10 p-5 shadow-soft transition-all duration-300 hover:shadow-soft-lg sm:p-8 md:w-auto md:max-w-none"
                 style={{ backgroundColor: service.softBg }}
               >
@@ -136,7 +131,7 @@ export default function ServicesSection() {
                     </div>
                   </div>
                 </div>
-              </motion.article>
+              </article>
             );
           })}
         </div>
