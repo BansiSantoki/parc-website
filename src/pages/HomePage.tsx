@@ -10,7 +10,6 @@ import AssessmentSection from '../components/home/AssessmentSection';
 import ParentFirstSection from '../components/home/ParentFirstSection';
 import PrinciplesSection from '../components/home/PrinciplesSection';
 import LeadGenerationBanner from '../components/LeadGenerationBanner';
-import BlogSection from '../components/home/BlogSection';
 import FAQSection from '../components/FAQSection';
 import AppointmentForm from '../components/AppointmentForm';
 import WhatsAppIcon from '../components/WhatsAppIcon';
@@ -35,7 +34,6 @@ export default function HomePage() {
       <ParentFirstSection />
       <PrinciplesSection />
       <LeadGenerationBanner />
-      <BlogSection />
       <FAQSection />
 
       {/* Strong Local SEO Homepage Section (from DOCX Section 28) */}

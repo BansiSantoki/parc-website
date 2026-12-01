@@ -32,7 +32,7 @@ export default function ServicesSection() {
         </div>
 
         {/* Creative Staggered Service Showcase */}
-        <div className="space-y-8">
+        <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-4 pb-4 sm:-mx-6 sm:px-6 md:mx-0 md:flex-col md:gap-0 md:overflow-visible md:px-0 md:pb-0 md:space-y-8">
           {CORE_SERVICES.map((service, idx) => {
             const Icon = SERVICE_ICONS[idx];
             const isEven = idx % 2 === 0;
@@ -44,7 +44,7 @@ export default function ServicesSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.45 }}
-                className="group rounded-[2.5rem] p-5 sm:p-8 border border-[#087CC1]/10 shadow-soft hover:shadow-soft-lg transition-all duration-300"
+                className="group w-[85vw] max-w-sm shrink-0 snap-center rounded-[2.5rem] border border-[#087CC1]/10 p-5 shadow-soft transition-all duration-300 hover:shadow-soft-lg sm:p-8 md:w-auto md:max-w-none"
                 style={{ backgroundColor: service.softBg }}
               >
                 <div
