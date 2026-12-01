@@ -44,7 +44,7 @@ export default function ServicesSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.45 }}
-                className="group w-[85vw] max-w-sm shrink-0 snap-center rounded-[2.5rem] border border-[#087CC1]/10 p-5 shadow-soft transition-all duration-300 hover:shadow-soft-lg sm:p-8 md:w-auto md:max-w-none"
+                className="group w-[78vw] max-w-sm shrink-0 snap-center rounded-[2.5rem] border border-[#087CC1]/10 p-5 shadow-soft transition-all duration-300 hover:shadow-soft-lg sm:p-8 md:w-auto md:max-w-none"
                 style={{ backgroundColor: service.softBg }}
               >
                 <div

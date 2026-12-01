@@ -28,7 +28,7 @@ export default function SEOHead({
     hasMap: SITE_CONFIG.googleMapsUrl,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Hop No. 7040, 7th Floor, Roongtha Shopping Hub, Indira Nagar, Agra-Mumbai Highway',
+      streetAddress: 'Shop No. 7040, 7th Floor, Roongtha Shopping Hub, Indira Nagar, Agra-Mumbai Highway',
       addressLocality: 'Nashik',
       addressRegion: 'Maharashtra',
       postalCode: '422009',

@@ -9,13 +9,13 @@ export const SITE_CONFIG = {
   whatsappNumber: '919175813525',
   whatsappBaseUrl: 'https://wa.me/919175813525',
   addressLines: [
-    'Hop No. 7040, 7th Floor,',
+    'Shop No. 7040, 7th Floor,',
     'Roongtha Shopping Hub,',
     'Indira Nagar, Agra-Mumbai Highway,',
     'Nashik, Maharashtra 422009, India.'
   ],
   addressFull:
-    'Hop No. 7040, 7th Floor, Roongtha Shopping Hub, Indira Nagar, Agra-Mumbai Highway, Nashik, Maharashtra 422009, India',
+    'Shop No. 7040, 7th Floor, Roongtha Shopping Hub, Indira Nagar, Agra-Mumbai Highway, Nashik, Maharashtra 422009, India',
   googleMapsUrl: 'https://maps.app.goo.gl/4WWYQcaRed2tqJEA?g_st=awb',
   googleMapsEmbedUrl:
     'https://www.google.com/maps?q=Roongtha+Shopping+Hub,+Indira+Nagar,+Agra-Mumbai+Highway,+Nashik,+Maharashtra+422009&output=embed',
